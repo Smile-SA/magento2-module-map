@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [2.2.0] - Unreleased
+## [2.2.0] - 2026-11-30
 [2.2.0]: https://github.com/Smile-SA/magento2-module-map/compare/2.1.3...2.2.0
 
 - Supported platforms: Magento 2.4.6 and later, Mage-OS 1.0.0 and later (tested up to Magento 2.4.9 and Mage-OS 4.0), PHP 8.1 to 8.5
